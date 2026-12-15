@@ -26,7 +26,3 @@ This project focuses on analysing a cybersecurity attack dataset obtained from K
 ## Dataset
 
 The project uses the Attack_Dataset.csv dataset obtained from Kaggle.
-
-## Author
-
-Diana Wanjiru
